@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillPath | Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="auth-screen" class="full-screen">
+        <div class="auth-card">
+            <div class="brand-row">
+                <div class="brand-mark">SP</div>
+                <div>
+                    <h1>SkillPath</h1>
+                    <p>Your journey to professional mastery starts here.</p>
+                </div>
+            </div>
+
+            <div class="auth-toggle">
+                <button id="login-tab" class="active" onclick="setAuthMode('login')">Log In</button>
+                <button id="signup-tab" onclick="setAuthMode('signup')">Sign Up</button>
+            </div>
+
+            <div id="auth-form">
+                <input type="text" id="username" placeholder="Username">
+                <input type="password" id="password" placeholder="Password">
+                <button onclick="handleAuth()" class="btn-primary" id="auth-btn">Log In</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+    <script src="script.js"></script>
+</body>
+</html>

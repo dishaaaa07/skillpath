@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillPath | Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container" class="app-shell">
+        <nav class="sidebar">
+            <div class="logo">SkillPath</div>
+            <ul>
+                <li onclick="location.href='dashboard.html'">🏠 Dashboard</li>
+                <li onclick="location.href='dashboard.html#discovery'">🔍 Discover Skills</li>
+                <li id="nav-profile" class="active">👤 My Profile</li>
+                <li onclick="logout()" class="logout-btn">🚪 Logout</li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <section id="profile" class="page">
+                <div class="section-top">
+                    <div>
+                        <p class="eyebrow">Profile</p>
+                        <h2>My learning profile</h2>
+                        <p class="subtitle">Review your progress and keep your favorite resources in one place.</p>
+                    </div>
+                </div>
+
+                <div class="profile-card profile-summary">
+                    <div>
+                        <p><strong>Username</strong></p>
+                        <p id="prof-user"></p>
+                    </div>
+                    <div>
+                        <p><strong>Total Completed</strong></p>
+                        <p id="prof-tasks">0</p>
+                    </div>
+                </div>
+
+                <h3>Saved resources</h3>
+                <div id="bookmark-list" class="bookmark-list"></div>
+            </section>
+        </main>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+    <script src="script.js"></script>
+</body>
+</html>

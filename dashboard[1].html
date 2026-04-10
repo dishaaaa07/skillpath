@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillPath | Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container" class="app-shell">
+        <nav class="sidebar">
+            <div class="logo">SkillPath</div>
+            <ul>
+                <li id="nav-dashboard" onclick="showPage('dashboard')">🏠 Dashboard</li>
+                <li id="nav-discovery" onclick="showPage('discovery')">🔍 Discover Skills</li>
+                <li id="nav-profile" onclick="location.href='profile.html'">👤 My Profile</li>
+                <li onclick="logout()" class="logout-btn">🚪 Logout</li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <section id="dashboard" class="page">
+                <div class="page-header">
+                    <div>
+                        <p class="eyebrow">Ready for your next step?</p>
+                        <h1>Welcome back, <span id="display-name">User</span>!</h1>
+                        <p class="subtitle">Track your progress, save learning resources, and generate a roadmap tailored to your goals.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span>🔥</span>
+                        <div>
+                            <strong id="streak-val">1</strong>
+                            <p>Current streak</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <span>📊</span>
+                        <div>
+                            <strong id="prog-val">0</strong>%
+                            <p>Roadmap completion</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <span>⭐</span>
+                        <div>
+                            <strong id="completed-count">0</strong>
+                            <p>Skills completed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+                    <button onclick="showPage('discovery')" class="btn-action">Browse learning paths</button>
+                    <button onclick="showQuiz()" class="btn-action btn-secondary">Try guided quiz</button>
+                </div>
+            </section>
+
+            <section id="discovery" class="page" style="display: none;">
+                <div class="section-top">
+                    <div>
+                        <p class="eyebrow">Skill roadmap</p>
+                        <h2>Generate your learning path</h2>
+                        <p class="subtitle">Choose a stream, level, and pace to create a career-ready plan.</p>
+                    </div>
+                </div>
+
+                <div class="controls-grid">
+                    <select id="stream-select"></select>
+                    <select id="level-select">
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                    <select id="view-select">
+                        <option value="week-wise">Week-wise</option>
+                        <option value="month-wise">Month-wise</option>
+                    </select>
+                    <button onclick="generateRoadmap()" class="btn-primary">Generate roadmap</button>
+                </div>
+
+                <div id="roadmap-output"></div>
+            </section>
+
+            <section id="quiz" class="page" style="display: none;">
+                <div class="section-top">
+                    <div>
+                        <p class="eyebrow">Guided quiz</p>
+                        <h2>Let’s find the right path for you</h2>
+                        <p class="subtitle">Answer a few quick questions and we’ll recommend a personalized roadmap.</p>
+                    </div>
+                </div>
+
+                <div class="quiz-card roadmap-card">
+                    <label>
+                        What area interests you most?
+                        <select id="quiz-stream"></select>
+                    </label>
+                    <label>
+                        What best describes your experience?
+                        <select id="quiz-experience">
+                            <option value="none">I’m just starting</option>
+                            <option value="some">I have some experience</option>
+                            <option value="strong">I want an expert challenge</option>
+                        </select>
+                    </label>
+                    <label>
+                        Which pace feels best?
+                        <select id="quiz-pace">
+                            <option value="steady">Steady progress</option>
+                            <option value="fast">Fast track</option>
+                            <option value="focus">Deep dive</option>
+                        </select>
+                    </label>
+                    <div class="quiz-actions">
+                        <button class="btn-primary" onclick="submitQuiz()">Recommend a path</button>
+                        <button class="btn-secondary" onclick="showPage('discovery', 'nav-discovery')">Browse manually</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="onboarding-overlay" class="onboarding-overlay hidden">
+        <div class="onboarding-card">
+            <h2>Welcome to SkillPath!</h2>
+            <p>Would you like to browse learning paths or take a quick guided quiz?</p>
+            <div class="onboarding-actions">
+                <button class="btn-primary" onclick="selectOnboarding('browse')">Browse paths</button>
+                <button class="btn-secondary" onclick="selectOnboarding('quiz')">Guided quiz</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+    <script src="script.js"></script>
+</body>
+</html>

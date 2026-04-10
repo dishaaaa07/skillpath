@@ -1,0 +1,453 @@
+{
+  "Web Development": {
+    "meta": {"title":"Web Development","summary":"Build web experiences from static pages to full-stack apps.","what":"User-facing websites and web apps","who":"Visual and product-focused builders"},
+    "levels":{
+      "beginner":{
+        "description":"Start by creating static pages, learn semantic HTML, responsive CSS and basic accessibility.",
+        "duration_weeks":4,
+        "milestones":["Create semantic pages","Responsive layout with flexbox/grid","Accessibility checklist applied"],
+        "projects":["Personal portfolio site","Accessible landing page with form"],
+        "items":["HTML semantics","Forms & labels","CSS layout (flex/grid)","Responsive breakpoints","Basic accessibility (alt, labels)"],
+        "resources":["MDN Web Docs","WebAIM","Frontend Mentor beginner"]
+      },
+      "intermediate":{
+        "description":"Make interactive interfaces with JavaScript, component patterns, and local state.",
+        "duration_weeks":6,
+        "milestones":["Understand DOM & events","Build reusable UI components","Implement client-side routing patterns"],
+        "projects":["Interactive TODO app","Small multi-page SPA without frameworks"],
+        "items":["Vanilla JS (ES6+)","DOM & events","State patterns","Module bundlers"],
+        "resources":["JavaScript.info","MDN","Frontend Mentor intermediate"]
+      },
+      "advanced":{
+        "description":"Deploy production-ready apps with performance, testing and CI/CD.",
+        "duration_weeks":8,
+        "milestones":["Optimize performance and accessibility","Add automated tests & linting","Deploy with CI/CD"],
+        "projects":["Full-stack app with API & auth","Performance-optimized SPA"],
+        "items":["Performance budgets","Accessibility audits","Progressive enhancement","Deployment workflows"],
+        "resources":["Lighthouse","Netlify Docs","Web Performance Basics"]
+      }
+    }
+  },
+
+  "Data Science":{
+    "meta": {"title":"Data Science","summary":"Analyze data and produce insights","what":"Cleaning, modeling, visualization","who":"Curious analysts"},
+    "levels":{
+      "beginner":{
+        "description":"Wrangle data, compute basic statistics and build simple visualizations.",
+        "duration_weeks":4,
+        "milestones":["Load and clean CSVs","Compute summary stats","Create charts to tell a story"],
+        "projects":["EDA on a public dataset","Short report with charts"],
+        "items":["Pandas basics","Descriptive stats","Matplotlib/Seaborn plotting"],
+        "resources":["Pandas docs","Khan Academy statistics"]
+      },
+      "intermediate":{
+        "description":"Feature engineering, simple models and validation workflows.",
+        "duration_weeks":6,
+        "milestones":["Feature creation","Train/test workflows","Evaluate models properly"],
+        "projects":["Predict a target with scikit-learn","Kaggle beginner notebook"],
+        "items":["Feature engineering","Scikit-learn basics","Cross-validation"],
+        "resources":["Scikit-learn tutorials","Kaggle Learn"]
+      },
+      "advanced":{
+        "description":"Productionize analyses and deploy models or dashboards.",
+        "duration_weeks":8,
+        "milestones":["Create reproducible pipelines","Deploy a dashboard","Serve a simple model"],
+        "projects":["Deploy model as API","Interactive dashboard (Streamlit)"],
+        "items":["Model packaging","Reproducible notebooks","Dashboarding"],
+        "resources":["Streamlit docs","Tableau Public"]
+      }
+    }
+  },
+
+  "Cybersecurity":{
+    "meta": {"title":"Cybersecurity","summary":"Protect systems from threats","what":"Defensive & offensive security","who":"Adversarial thinkers"},
+    "levels":{
+      "beginner":{
+        "description":"Network → Linux → scripting → OWASP → labs. Practical hands-on basics.",
+        "duration_weeks":6,
+        "milestones":["Networking fundamentals","Linux command line","Basic scripting","OWASP Top 10 overview","Complete beginner CTF lab"],
+        "projects":["Home lab with VMs","Script to parse logs","Harden a demo web app"],
+        "items":["OSI/TCP-IP, subnetting","ping/traceroute/tcpdump","Linux shell & permissions","Bash/Python scripting","OWASP basics"],
+        "resources":["TryHackMe Beginner","OverTheWire Bandit","Linux Journey","OWASP Top 10"]
+      },
+      "intermediate":{
+        "description":"Detecting & responding: logging, monitoring, pentesting fundamentals.",
+        "duration_weeks":8,
+        "milestones":["Build logging pipeline","Threat modeling","Practice pentest labs"],
+        "projects":["SIEM demo with ELK","Threat model for small app","Pentest writeup"],
+        "items":["SIEM & logging","Threat modeling","Penetration testing basics"],
+        "resources":["SANS resources","TryHackMe intermediate"]
+      },
+      "advanced":{
+        "description":"Secure engineering, cloud security, audits, and red/blue ops at scale.",
+        "duration_weeks":10,
+        "milestones":["Design secure architectures","Perform audits","Run incident response drills"],
+        "projects":["Threat-informed design for a system","Full audit & remediation plan"],
+        "items":["Secure SDLC","Cloud security patterns","Audit methodologies"],
+        "resources":["OpenZeppelin guides","Security frameworks"]
+      }
+    }
+  },
+
+  "Artificial Intelligence":{
+    "meta": {"title":"Artificial Intelligence","summary":"Intelligent systems across perception and reasoning","what":"AI models & systems","who":"Algorithmic thinkers"},
+    "levels":{
+      "beginner":{
+        "description":"Math and Python foundations to manipulate arrays and basic algorithms.",
+        "duration_weeks":6,
+        "milestones":["Linear algebra basics","Probability fundamentals","NumPy experiments"],
+        "projects":["Implement matrix ops with NumPy","Small search algorithm demo"],
+        "items":["Vectors/matrices","Probability & expectation","NumPy basics"],
+        "resources":["Khan Academy","NumPy docs"]
+      },
+      "intermediate":{
+        "description":"Classical AI techniques and introductory ML models with evaluation.",
+        "duration_weeks":8,
+        "milestones":["Search algorithms","Knowledge representations","Train simple models"],
+        "projects":["Implement A* search","Small classification pipeline"],
+        "items":["Search & planning","Feature representation","Model evaluation"],
+        "resources":["AI textbooks","Hands-on ML"]
+      },
+      "advanced":{
+        "description":"Deep learning, interpretability and production concerns for AI systems.",
+        "duration_weeks":12,
+        "milestones":["Train deep models","Apply interpretability methods","Deploy model responsibly"],
+        "projects":["Train CNN on a dataset","Apply SHAP/LIME to explain predictions"],
+        "items":["Neural architectures","Interpretability","Responsible deployment"],
+        "resources":["Deep Learning Book","Research papers"]
+      }
+    }
+  },
+
+  "Machine Learning":{
+    "meta": {"title":"Machine Learning","summary":"Predictive models and workflows","what":"ML models & pipelines","who":"Experiment-driven builders"},
+    "levels":{
+      "beginner":{
+        "description":"Data prep, baseline models, and evaluation metrics.",
+        "duration_weeks":5,
+        "milestones":["Clean dataset","Train baseline model","Evaluate results"],
+        "projects":["Simple classifier with scikit-learn","Kaggle playground notebook"],
+        "items":["Pandas & NumPy","Train/test split","Logistic regression"],
+        "resources":["Scikit-learn tutorials","Kaggle Learn"]
+      },
+      "intermediate":{
+        "description":"Advanced models, feature engineering and hyperparameter tuning.",
+        "duration_weeks":8,
+        "milestones":["Feature pipelines","Hyperparameter search","Ensemble methods"],
+        "projects":["Kaggle intermediate project","Tune an ensemble model"],
+        "items":["Feature engineering","Cross-validation","Ensembles & boosting"],
+        "resources":["Hands-on ML","Kaggle tutorials"]
+      },
+      "advanced":{
+        "description":"Scale models, deep learning specializations, and MLOps practices.",
+        "duration_weeks":12,
+        "milestones":["Train deep architectures","Deploy & monitor models","Maintain model lifecycle"],
+        "projects":["Train & serve a neural model","Build monitoring for model drift"],
+        "items":["Deep learning frameworks","Model serving","MLOps pipelines"],
+        "resources":["TensorFlow/PyTorch docs","MLOps guides"]
+      }
+    }
+  },
+
+  "Cloud Computing":{
+    "meta": {"title":"Cloud Computing","summary":"Design and operate cloud services","what":"Cloud platforms & infra","who":"Systems engineers"},
+    "levels":{
+      "beginner":{
+        "description":"Hands-on cloud sandbox: launch VMs, store objects, and explore IAM.",
+        "duration_weeks":3,
+        "milestones":["Create sandbox account","Launch VM/service","Store & retrieve objects"],
+        "projects":["Deploy static site to object storage","Run tiny web server on VM"],
+        "items":["Compute & storage basics","Object storage","IAM basics"],
+        "resources":["Cloud provider docs","Free tier labs"]
+      },
+      "intermediate":{
+        "description":"Managed services, serverless, and CI/CD integration.",
+        "duration_weeks":6,
+        "milestones":["Use managed DB","Deploy serverless function","Build CI/CD pipeline"],
+        "projects":["Serverless API","Managed DB-backed app"],
+        "items":["Managed DBs","Serverless patterns","CI/CD basics"],
+        "resources":["Provider tutorials","Hands-on labs"]
+      },
+      "advanced":{
+        "description":"Architect cost-effective, observable and resilient cloud systems.",
+        "duration_weeks":8,
+        "milestones":["Infra as code","Design HA system","Cost & observability"],
+        "projects":["Terraform-managed infra","Highly available service design"],
+        "items":["IaC","HA & failover","Observability & cost control"],
+        "resources":["Terraform docs","SRE guides"]
+      }
+    }
+  },
+
+  "DevOps":{
+    "meta": {"title":"DevOps","summary":"Automate delivery and operations","what":"CI/CD, containers, orchestration","who":"Automation-focused engineers"},
+    "levels":{
+      "beginner":{
+        "description":"Version control, simple CI and reproducible builds.",
+        "duration_weeks":3,
+        "milestones":["Use Git & PR workflow","Add CI to run tests","Produce build artifacts"],
+        "projects":["Repo with CI running unit tests","Auto-lint on push"],
+        "items":["Git workflows","CI basics","Automated tests"],
+        "resources":["Pro Git","CI provider docs"]
+      },
+      "intermediate":{
+        "description":"Containers, infra as code, and testable pipelines.",
+        "duration_weeks":6,
+        "milestones":["Containerize app","Write IaC templates","Automate deployments"],
+        "projects":["Dockerized app with Terraform infra"],
+        "items":["Docker","Terraform basics","CI/CD pipelines"],
+        "resources":["Docker docs","Terraform guides"]
+      },
+      "advanced":{
+        "description":"Orchestration, SRE practices and large-scale reliability engineering.",
+        "duration_weeks":10,
+        "milestones":["Run K8s cluster","Implement observability","Define SLIs/SLOs"],
+        "projects":["K8s deployment with monitoring stack","SLO-driven runbooks"],
+        "items":["Kubernetes","Observability stacks","SRE practices"],
+        "resources":["Kubernetes docs","Prometheus guides"]
+      }
+    }
+  },
+
+  "Mobile App Development":{
+    "meta": {"title":"Mobile App Development","summary":"Build native & cross-platform mobile apps","what":"Mobile UI & platform features","who":"Product-focused builders"},
+    "levels":{
+      "beginner":{
+        "description":"Create simple apps, learn lifecycle and basic UI components.",
+        "duration_weeks":4,
+        "milestones":["Create hello-world app","Implement navigation","Persist simple data"],
+        "projects":["To-do app with local storage","Multi-screen demo app"],
+        "items":["Platform SDK basics","App lifecycle","UI components"],
+        "resources":["Official platform docs","Starter tutorials"]
+      },
+      "intermediate":{
+        "description":"Cross-platform choices, performance and native integrations.",
+        "duration_weeks":6,
+        "milestones":["State management","Native bridges","Optimize UI"],
+        "projects":["React Native/Flutter app integrated with native module"],
+        "items":["State management","Platform APIs","Testing & profiling"],
+        "resources":["React Native docs","Flutter docs"]
+      },
+      "advanced":{
+        "description":"Release, monitor and iterate apps for production quality and scale.",
+        "duration_weeks":8,
+        "milestones":["Implement analytics & crash reporting","Manage release channels","Optimize startup & battery"],
+        "projects":["App store release with versioning & analytics"],
+        "items":["Release workflows","Monitoring & analytics","Performance profiling"],
+        "resources":["Play Store docs","App Store guidelines"]
+      }
+    }
+  },
+
+  "UI/UX Design":{
+    "meta": {"title":"UI/UX Design","summary":"Design usable interfaces and experiences","what":"Research, visual & interaction design","who":"Empathetic designers"},
+    "levels":{
+      "beginner":{
+        "description":"Design fundamentals and quick prototyping.",
+        "duration_weeks":3,
+        "milestones":["Study typography & spacing","Create simple prototypes","Perform basic usability checks"],
+        "projects":["Redesign a small landing page","Create a UI kit in Figma"],
+        "items":["Typography","Color & contrast","Layout grids"],
+        "resources":["Don’t Make Me Think","Figma tutorials"]
+      },
+      "intermediate":{
+        "description":"Prototyping, interaction design and user testing.",
+        "duration_weeks":6,
+        "milestones":["Build interactive prototypes","Run usability tests","Iterate on designs"],
+        "projects":["Clickable prototype tested with users"],
+        "items":["Wireframes","Prototyping","User testing"],
+        "resources":["Interaction design books","NN/g articles"]
+      },
+      "advanced":{
+        "description":"Design systems, research-driven design and scaling design work.",
+        "duration_weeks":8,
+        "milestones":["Create a design system","Run longitudinal research","Scale components across teams"],
+        "projects":["Design system & component library"],
+        "items":["Design tokens","Component libraries","Research methods"],
+        "resources":["Design systems guides","Research toolkits"]
+      }
+    }
+  },
+
+  "Blockchain Development":{
+    "meta": {"title":"Blockchain Development","summary":"Smart contracts and dApps","what":"Decentralized systems","who":"Curious engineers"},
+    "levels":{
+      "beginner":{
+        "description":"Wallets, keys, transactions and simple contract deployment on testnets.",
+        "duration_weeks":4,
+        "milestones":["Create wallet & manage keys","Deploy simple contract on testnet","Interact with contract via UI"],
+        "projects":["HelloWorld contract on testnet","Simple dApp interaction UI"],
+        "items":["Keys & wallets","Transactions basics","Intro to Solidity"],
+        "resources":["Solidity docs","OpenZeppelin starter"]
+      },
+      "intermediate":{
+        "description":"Contract testing, security patterns, and gas optimization.",
+        "duration_weeks":6,
+        "milestones":["Write unit tests for contracts","Apply security patterns","Optimize gas costs"],
+        "projects":["Token contract with tests","Gas-optimized contract"],
+        "items":["Contract testing","Security (reentrancy)","Gas & deployments"],
+        "resources":["OpenZeppelin guides","Ethers docs"]
+      },
+      "advanced":{
+        "description":"Design token economics, audits, and integrate off-chain oracles.",
+        "duration_weeks":8,
+        "milestones":["Design token model","Audit & mitigate vulnerabilities","Integrate oracles"],
+        "projects":["Full dApp with oracle integration"],
+        "items":["Tokenomics","Auditing patterns","Oracles & bridges"],
+        "resources":["Audit firm writeups","Research papers"]
+      }
+    }
+  },
+
+  "Python Programming":{
+    "meta": {"title":"Python Programming","summary":"Versatile language for many domains","what":"Scripting, web, data","who":"All levels"},
+    "levels":{
+      "beginner":{
+        "description":"Write scripts and small programs to automate tasks and process files.",
+        "duration_weeks":3,
+        "milestones":["Install Python & venv","Write simple scripts","Work with files/CSV"],
+        "projects":["Automation script","Simple CLI tool"],
+        "items":["Syntax & control flow","File I/O","Functions & modules"],
+        "resources":["Automate the Boring Stuff","Python docs"]
+      },
+      "intermediate":{
+        "description":"Use libraries, testing, and build maintainable codebases.",
+        "duration_weeks":6,
+        "milestones":["Use virtualenv & packaging","Write tests","Use common libraries (requests,pandas)"],
+        "projects":["Small web scraper","Data munging script with tests"],
+        "items":["OOP basics","Testing (pytest)","Packaging & pip"]
+      },
+      "advanced":{
+        "description":"Scale Python projects, profile, and deploy services or data apps.",
+        "duration_weeks":8,
+        "milestones":["Profile & optimize","Containerize app","Deploy web or data service"],
+        "projects":["Deploy Flask app","Performance-tuned data pipeline"],
+        "items":["Profiling","Concurrency basics","Web frameworks & data libs"]
+      }
+    }
+  },
+
+  "Java Programming":{
+    "meta": {"title":"Java Programming","summary":"Robust typed language for backend & Android","what":"Enterprise & systems","who":"Those who like static typing"},
+    "levels":{
+      "beginner":{
+        "description":"Set up JDK, write OOP programs and understand collections.",
+        "duration_weeks":4,
+        "milestones":["JDK setup","Write OOP examples","Use collections"],
+        "projects":["CLI contact manager"],
+        "items":["Classes & inheritance","Collections","Exceptions & I/O"],
+        "resources":["Oracle Java tutorials","Java basics courses"]
+      },
+      "intermediate":{
+        "description":"Build backend components, use frameworks and testing." ,
+        "duration_weeks":6,
+        "milestones":["Build REST API","Add tests","Integrate persistence (JDBC/ORM)"],
+        "projects":["Spring Boot REST service"],
+        "items":["Maven/Gradle","JUnit","Spring basics"],
+        "resources":["Spring guides","Maven docs"]
+      },
+      "advanced":{
+        "description":"Tuning JVM, monitoring and running Java at scale.",
+        "duration_weeks":8,
+        "milestones":["Profile JVM","Tune GC & memory","Deploy resilient services"],
+        "projects":["Large-scale service with monitoring"],
+        "items":["JVM internals","Profiling tools","Observability"],
+        "resources":["JVM docs","Monitoring tools"]
+      }
+    }
+  },
+
+  "Data Structures and Algorithms (DSA)":{
+    "meta": {"title":"DSA","summary":"Core algorithmic skills","what":"Structures & algorithms","who":"Problem solvers"},
+    "levels":{
+      "beginner":{
+        "description":"Implement arrays, linked lists and analyze complexity; solve easy problems.",
+        "duration_weeks":4,
+        "milestones":["Implement basic structures","Analyze complexity","Solve simple problems"],
+        "projects":["Implement list/tree basics in chosen language"],
+        "items":["Arrays & linked lists","Big-O basics","Recursion"],
+        "resources":["Intro algorithm courses","LeetCode easy"]
+      },
+      "intermediate":{
+        "description":"Master trees, graphs, DP and medium problems.",
+        "duration_weeks":8,
+        "milestones":["Tree traversals","Graph algorithms","DP patterns"],
+        "projects":["Solve medium problem set","Implement graph algorithms"],
+        "items":["Trees & graphs","Dynamic programming","Greedy strategies"],
+        "resources":["LeetCode","Algorithms textbooks"]
+      },
+      "advanced":{
+        "description":"Optimize and adapt algorithms for systems constraints and parallelism.",
+        "duration_weeks":10,
+        "milestones":["Memory & time optimizations","Parallel algorithms","Advanced problem solving"],
+        "projects":["Optimize real workloads","Parallelize algorithms"],
+        "items":["Parallelism","Cache-aware algorithms","Advanced optimizations"],
+        "resources":["Advanced algorithms texts"]
+      }
+    }
+  },
+
+  "Software Testing":{
+    "meta":{"title":"Software Testing","summary":"Quality via testing","what":"Unit, integration, E2E","who":"Quality-focused builders"},
+    "levels":{
+      "beginner":{ "description":"Write unit tests and learn testable design.", "duration_weeks":3, "milestones":["Add unit tests","Use test runner"], "projects":["Add tests to small project"], "items":["Unit tests","Assertions"], "resources":["xUnit guides"]},
+      "intermediate":{ "description":"Integration & E2E tests and test data handling.", "duration_weeks":5, "milestones":["Integration tests","E2E flows"], "projects":["E2E test suite"], "items":["Integration testing","E2E tools"], "resources":["Cypress docs"]},
+      "advanced":{ "description":"Automate tests in CI, performance & security testing.", "duration_weeks":8, "milestones":["CI integration","Performance tests"], "projects":["CI test matrix & flakiness handling"], "items":["CI pipelines","Load testing"], "resources":["CI provider docs"]}
+    }
+  },
+
+  "Internet of Things (IoT)":{
+    "meta":{"title":"IoT","summary":"Device-cloud systems","what":"Embedded & connectivity","who":"Hardware-software tinkerers"},
+    "levels":{
+      "beginner":{ "description":"Microcontroller basics and sensor reads.", "duration_weeks":4, "milestones":["Set up MCU","Read sensor","Send reading to cloud"], "projects":["Temp logger to dashboard"], "items":["GPIO & ADC","Embedded basics"], "resources":["Arduino guides"]},
+      "intermediate":{ "description":"Connectivity & edge processing.", "duration_weeks":6, "milestones":["MQTT messaging","Edge filtering"], "projects":["MQTT pipeline with cloud ingestion"], "items":["MQTT","Edge compute"], "resources":["Platform docs"]},
+      "advanced":{ "description":"Fleet management, OTA and security.", "duration_weeks":8, "milestones":["OTA setup","Device auth"], "projects":["OTA pipeline","Secure device fleet"], "items":["OTA & auth","Fleet ops"], "resources":["IoT security guides"]}
+    }
+  },
+
+  "Game Development":{
+    "meta":{"title":"Game Development","summary":"Interactive play systems","what":"Mechanics, engines","who":"Creative coders"},
+    "levels":{
+      "beginner":{ "description":"Prototype a playable concept.", "duration_weeks":4, "milestones":["Build game loop","Handle input","Basic physics"], "projects":["Pong or platformer prototype"], "items":["Game loop","Input","Collision"], "resources":["Unity Learn"]},
+      "intermediate":{ "description":"Engine workflows & asset pipelines.", "duration_weeks":6, "milestones":["Use engine features","Asset pipelines"], "projects":["Small level with assets"], "items":["Scripting & components","Asset management"], "resources":["Unreal/Unity docs"]},
+      "advanced":{ "description":"Networking & optimization.", "duration_weeks":8, "milestones":["Profile & optimize","Implement networking"], "projects":["Multiplayer prototype"], "items":["Profiling","Networking"], "resources":["Optimization guides"]}
+    }
+  },
+
+  "Big Data":{
+    "meta":{"title":"Big Data","summary":"Scale data processing","what":"Distributed storage & processing","who":"Scale-oriented engineers"},
+    "levels":{
+      "beginner":{ "description":"Process large datasets locally and learn partitioning.", "duration_weeks":4, "milestones":["Process large CSVs","Understand partitioning"], "projects":["Local Spark job"], "items":["File formats","Batch processing"], "resources":["Spark docs"]},
+      "intermediate":{ "description":"Streaming & ETL patterns.", "duration_weeks":6, "milestones":["Kafka basics","Stream transforms"], "projects":["Streaming pipeline demo"], "items":["Kafka","ETL/ELT"], "resources":["Kafka docs"]},
+      "advanced":{ "description":"Governance, observability, cost control.", "duration_weeks":8, "milestones":["Observability","Governance policies"], "projects":["Operational pipeline"], "items":["Governance","Cost control"], "resources":["Data governance docs"]}
+    }
+  },
+
+  "Digital Marketing":{
+    "meta":{"title":"Digital Marketing","summary":"Grow users with data & experiments","what":"Acquisition & retention","who":"Analytical creatives"},
+    "levels":{
+      "beginner":{ "description":"Set up analytics and baseline funnel.", "duration_weeks":3, "milestones":["Analytics setup","Define funnel"], "projects":["Track sign-up funnel"], "items":["Analytics basics","Funnel mapping"], "resources":["GA Academy"]},
+      "intermediate":{ "description":"Content, SEO and paid tests.", "duration_weeks":6, "milestones":["Run content experiment","Optimize ads"], "projects":["SEO-driven content campaign"], "items":["SEO","A/B testing"], "resources":["Moz guides"]},
+      "advanced":{ "description":"LTV, cohorts, large-scale growth programs.", "duration_weeks":8, "milestones":["Cohort analysis","LTV modeling"], "projects":["Retention program"], "items":["Cohort analysis","LTV"], "resources":["Growth articles"]}
+    }
+  },
+
+  "Computer Networks":{
+    "meta":{"title":"Computer Networks","summary":"How devices communicate","what":"Protocols, routing","who":"Low-level systems engineers"},
+    "levels":{
+      "beginner":{ "description":"Addressing, OSI/TCP-IP, packet capture basics.", "duration_weeks":3, "milestones":["OSI/TCP-IP","Subnetting","Packet capture with Wireshark"], "projects":["Small virtual lab with routing"], "items":["IP basics","Subnetting","Wireshark"], "resources":["Networking primers"]},
+      "intermediate":{ "description":"Routing/switching protocols and hands-on labs.", "duration_weeks":6, "milestones":["Configure routing","Switching concepts"], "projects":["Lab with routers & VLANs"], "items":["Routing protocols","Switching"], "resources":["Cisco labs"]},
+      "advanced":{ "description":"SDN, cloud networking and performance/security tuning.", "duration_weeks":8, "milestones":["Design VPC patterns","Service mesh experiments"], "projects":["Service mesh PoC"], "items":["SDN","Service meshes","QoS"], "resources":["Cloud networking docs"]}
+    }
+  },
+
+  "Database Management Systems (DBMS)":{
+    "meta":{"title":"DBMS","summary":"Design & operate databases","what":"Relational & NoSQL","who":"Data engineers & developers"},
+    "levels":{
+      "beginner":{ "description":"Schema design, SQL queries and transactions.", "duration_weeks":4, "milestones":["Design schema","Write queries","Run safe migration"], "projects":["Small app with persistent storage"], "items":["SQL & joins","Normalization","Transactions"], "resources":["Postgres docs"]},
+      "intermediate":{ "description":"Indexing, query optimization and NoSQL tradeoffs.", "duration_weeks":6, "milestones":["Add indexes","Optimize queries","Evaluate NoSQL"], "projects":["Optimize reporting queries"], "items":["Indexes","Query plans","NoSQL basics"], "resources":["DB tuning guides"]},
+      "advanced":{ "description":"Sharding, replication, backups and production maintenance.", "duration_weeks":8, "milestones":["Set up replication","Plan shard strategy","Automate backups"], "projects":["Migrate & scale DB"], "items":["Sharding","Replication","Backup strategies"], "resources":["Operational DB guides"]}
+    }
+  }
+
+}
